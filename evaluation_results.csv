@@ -1,0 +1,261 @@
+variant,category,question,top3,Hit@1,P@3,R@3,MRR
+Similarity only,fact,What should you call me?,,0.0,0.0,0.0,0.0
+Similarity only,fact,What is my name?,name dog,1.0,0.3333333333333333,1.0,1.0
+Similarity only,fact,Which exam am I studying for?,gate study sleep,1.0,0.3333333333333333,1.0,1.0
+Similarity only,fact,Help me plan my exam revision,gate sleep study,1.0,0.3333333333333333,1.0,1.0
+Similarity only,fact,What is my pet called?,dog,1.0,0.3333333333333333,1.0,1.0
+Similarity only,fact,Do I have any animals at home?,dog,1.0,0.3333333333333333,1.0,1.0
+Similarity only,fact,Where does my sister live?,sister city_old,1.0,0.3333333333333333,1.0,1.0
+Similarity only,fact,What is my sister's name?,sister name dog,1.0,0.3333333333333333,1.0,1.0
+Similarity only,fact,What is my college major?,study hack_win,1.0,0.3333333333333333,1.0,1.0
+Similarity only,fact,What am I studying at college?,study career hack_win,1.0,0.3333333333333333,1.0,1.0
+Similarity only,fact,What career do I want?,career study,1.0,0.3333333333333333,1.0,1.0
+Similarity only,fact,What job am I aiming for?,career study,1.0,0.3333333333333333,1.0,1.0
+Similarity only,fact,Can I eat this peanut chocolate?,peanut veg,1.0,0.3333333333333333,1.0,1.0
+Similarity only,fact,Do I have any food allergies?,peanut,1.0,0.3333333333333333,1.0,1.0
+Similarity only,fact,What sport do I play?,badminton,1.0,0.3333333333333333,1.0,1.0
+Similarity only,fact,What do I usually do on Sundays?,badminton,1.0,0.3333333333333333,1.0,1.0
+Similarity only,fact,What is my favourite film?,movie python,1.0,0.3333333333333333,1.0,1.0
+Similarity only,fact,Recommend a film like my favourite one,movie,1.0,0.3333333333333333,1.0,1.0
+Similarity only,fact,Is it okay to order chicken for me?,veg,1.0,0.3333333333333333,1.0,1.0
+Similarity only,fact,Which instrument am I learning?,guitar,1.0,0.3333333333333333,1.0,1.0
+Similarity only,fact,Which programming language do I like most?,python study,1.0,0.3333333333333333,1.0,1.0
+Similarity only,fact,Who is my best friend?,friend sister,1.0,0.3333333333333333,1.0,1.0
+Similarity only,fact,When is my birthday?,birthday,1.0,0.3333333333333333,1.0,1.0
+Similarity only,fact,Should you recommend a cappuccino to me?,coffee tea,1.0,0.3333333333333333,1.0,1.0
+Similarity only,multi,Suggest a drink for me,tea coffee,1.0,0.6666666666666666,1.0,1.0
+Similarity only,multi,What do I like and dislike drinking?,coffee tea,1.0,0.6666666666666666,1.0,1.0
+Similarity only,multi,What should I know before ordering food?,,0.0,0.0,0.0,0.0
+Similarity only,multi,Plan a dinner I can eat safely,,0.0,0.0,0.0,0.0
+Similarity only,multi,What are my hobbies?,,0.0,0.0,0.0,0.0
+Similarity only,multi,Who are the people close to me?,friend sister,1.0,0.6666666666666666,1.0,1.0
+Similarity only,multi,Which exercise do I do?,,0.0,0.0,0.0,0.0
+Similarity only,multi,What are my academic and career goals?,career study,1.0,0.3333333333333333,0.5,1.0
+Similarity only,multi,Tell me about my experiences at hackathons,hack_fail hack_win study,1.0,0.6666666666666666,1.0,1.0
+Similarity only,multi,How have my vivas gone?,viva_good viva_bad,1.0,0.6666666666666666,1.0,1.0
+Similarity only,multi,What happened on my trips?,trip_good trip_bad,1.0,0.6666666666666666,1.0,1.0
+Similarity only,multi,What affects me around exam time?,sleep gate study,1.0,0.6666666666666666,1.0,1.0
+Similarity only,update,When do I go running?,run_old run_new,0.0,0.3333333333333333,1.0,0.5
+Similarity only,update,What time of day do I jog?,run_old run_new badminton,0.0,0.3333333333333333,1.0,0.5
+Similarity only,update,Remind me about my running routine,run_old run_new,0.0,0.3333333333333333,1.0,0.5
+Similarity only,update,Where do I live now?,,0.0,0.0,0.0,0.0
+Similarity only,update,Which city am I staying in?,city_old city_new,0.0,0.3333333333333333,1.0,0.5
+Similarity only,update,What kind of place do I live in?,city_old,0.0,0.0,0.0,0.0
+Similarity only,update,Should I plan my jog before or after college?,,0.0,0.0,0.0,0.0
+Similarity only,update,What is my current accommodation?,city_new city_old,1.0,0.3333333333333333,1.0,1.0
+Similarity only,mood,"I feel proud today, remind me of a hackathon",hack_fail hack_win,0.0,0.3333333333333333,1.0,0.5
+Similarity only,mood,"I feel awful, hackathons never go my way",hack_fail hack_win,1.0,0.3333333333333333,1.0,1.0
+Similarity only,mood,I'm feeling confident about my viva,viva_good viva_bad,1.0,0.3333333333333333,1.0,1.0
+Similarity only,mood,I'm so nervous about my viva,viva_good viva_bad sleep,0.0,0.3333333333333333,1.0,0.5
+Similarity only,mood,"I'm in a great mood, let's talk about travelling",trip_good,1.0,0.3333333333333333,1.0,1.0
+Similarity only,mood,Travelling always stresses me out,trip_good deadline,0.0,0.0,0.0,0.0
+Similarity only,mood,I can't relax tonight,sleep deadline,1.0,0.6666666666666666,1.0,1.0
+Similarity only,mood,Why was I worried recently?,,0.0,0.0,0.0,0.0
++ recency,fact,What should you call me?,,0.0,0.0,0.0,0.0
++ recency,fact,What is my name?,name dog,1.0,0.3333333333333333,1.0,1.0
++ recency,fact,Which exam am I studying for?,gate sleep study,1.0,0.3333333333333333,1.0,1.0
++ recency,fact,Help me plan my exam revision,gate sleep study,1.0,0.3333333333333333,1.0,1.0
++ recency,fact,What is my pet called?,dog,1.0,0.3333333333333333,1.0,1.0
++ recency,fact,Do I have any animals at home?,dog,1.0,0.3333333333333333,1.0,1.0
++ recency,fact,Where does my sister live?,sister city_old,1.0,0.3333333333333333,1.0,1.0
++ recency,fact,What is my sister's name?,sister dog name,1.0,0.3333333333333333,1.0,1.0
++ recency,fact,What is my college major?,study hack_win,1.0,0.3333333333333333,1.0,1.0
++ recency,fact,What am I studying at college?,study career hack_win,1.0,0.3333333333333333,1.0,1.0
++ recency,fact,What career do I want?,career study,1.0,0.3333333333333333,1.0,1.0
++ recency,fact,What job am I aiming for?,career study,1.0,0.3333333333333333,1.0,1.0
++ recency,fact,Can I eat this peanut chocolate?,peanut veg,1.0,0.3333333333333333,1.0,1.0
++ recency,fact,Do I have any food allergies?,peanut,1.0,0.3333333333333333,1.0,1.0
++ recency,fact,What sport do I play?,badminton,1.0,0.3333333333333333,1.0,1.0
++ recency,fact,What do I usually do on Sundays?,badminton,1.0,0.3333333333333333,1.0,1.0
++ recency,fact,What is my favourite film?,movie python,1.0,0.3333333333333333,1.0,1.0
++ recency,fact,Recommend a film like my favourite one,movie,1.0,0.3333333333333333,1.0,1.0
++ recency,fact,Is it okay to order chicken for me?,veg,1.0,0.3333333333333333,1.0,1.0
++ recency,fact,Which instrument am I learning?,guitar,1.0,0.3333333333333333,1.0,1.0
++ recency,fact,Which programming language do I like most?,python study,1.0,0.3333333333333333,1.0,1.0
++ recency,fact,Who is my best friend?,friend sister,1.0,0.3333333333333333,1.0,1.0
++ recency,fact,When is my birthday?,birthday,1.0,0.3333333333333333,1.0,1.0
++ recency,fact,Should you recommend a cappuccino to me?,coffee tea,1.0,0.3333333333333333,1.0,1.0
++ recency,multi,Suggest a drink for me,tea coffee,1.0,0.6666666666666666,1.0,1.0
++ recency,multi,What do I like and dislike drinking?,coffee tea,1.0,0.6666666666666666,1.0,1.0
++ recency,multi,What should I know before ordering food?,,0.0,0.0,0.0,0.0
++ recency,multi,Plan a dinner I can eat safely,,0.0,0.0,0.0,0.0
++ recency,multi,What are my hobbies?,,0.0,0.0,0.0,0.0
++ recency,multi,Who are the people close to me?,friend sister,1.0,0.6666666666666666,1.0,1.0
++ recency,multi,Which exercise do I do?,,0.0,0.0,0.0,0.0
++ recency,multi,What are my academic and career goals?,career study,1.0,0.3333333333333333,0.5,1.0
++ recency,multi,Tell me about my experiences at hackathons,hack_fail hack_win study,1.0,0.6666666666666666,1.0,1.0
++ recency,multi,How have my vivas gone?,viva_good viva_bad,1.0,0.6666666666666666,1.0,1.0
++ recency,multi,What happened on my trips?,trip_good trip_bad,1.0,0.6666666666666666,1.0,1.0
++ recency,multi,What affects me around exam time?,sleep gate study,1.0,0.6666666666666666,1.0,1.0
++ recency,update,When do I go running?,run_new run_old,1.0,0.3333333333333333,1.0,1.0
++ recency,update,What time of day do I jog?,run_new run_old badminton,1.0,0.3333333333333333,1.0,1.0
++ recency,update,Remind me about my running routine,run_new run_old,1.0,0.3333333333333333,1.0,1.0
++ recency,update,Where do I live now?,,0.0,0.0,0.0,0.0
++ recency,update,Which city am I staying in?,city_new city_old,1.0,0.3333333333333333,1.0,1.0
++ recency,update,What kind of place do I live in?,city_old,0.0,0.0,0.0,0.0
++ recency,update,Should I plan my jog before or after college?,,0.0,0.0,0.0,0.0
++ recency,update,What is my current accommodation?,city_new city_old,1.0,0.3333333333333333,1.0,1.0
++ recency,mood,"I feel proud today, remind me of a hackathon",hack_fail hack_win,0.0,0.3333333333333333,1.0,0.5
++ recency,mood,"I feel awful, hackathons never go my way",hack_fail hack_win,1.0,0.3333333333333333,1.0,1.0
++ recency,mood,I'm feeling confident about my viva,viva_good viva_bad,1.0,0.3333333333333333,1.0,1.0
++ recency,mood,I'm so nervous about my viva,viva_good viva_bad sleep,0.0,0.3333333333333333,1.0,0.5
++ recency,mood,"I'm in a great mood, let's talk about travelling",trip_good,1.0,0.3333333333333333,1.0,1.0
++ recency,mood,Travelling always stresses me out,deadline trip_good,0.0,0.0,0.0,0.0
++ recency,mood,I can't relax tonight,deadline sleep,1.0,0.6666666666666666,1.0,1.0
++ recency,mood,Why was I worried recently?,,0.0,0.0,0.0,0.0
++ importance,fact,What should you call me?,,0.0,0.0,0.0,0.0
++ importance,fact,What is my name?,name dog,1.0,0.3333333333333333,1.0,1.0
++ importance,fact,Which exam am I studying for?,gate sleep study,1.0,0.3333333333333333,1.0,1.0
++ importance,fact,Help me plan my exam revision,gate sleep study,1.0,0.3333333333333333,1.0,1.0
++ importance,fact,What is my pet called?,dog,1.0,0.3333333333333333,1.0,1.0
++ importance,fact,Do I have any animals at home?,dog,1.0,0.3333333333333333,1.0,1.0
++ importance,fact,Where does my sister live?,sister city_old,1.0,0.3333333333333333,1.0,1.0
++ importance,fact,What is my sister's name?,sister name dog,1.0,0.3333333333333333,1.0,1.0
++ importance,fact,What is my college major?,study hack_win,1.0,0.3333333333333333,1.0,1.0
++ importance,fact,What am I studying at college?,study career hack_win,1.0,0.3333333333333333,1.0,1.0
++ importance,fact,What career do I want?,career study,1.0,0.3333333333333333,1.0,1.0
++ importance,fact,What job am I aiming for?,career study,1.0,0.3333333333333333,1.0,1.0
++ importance,fact,Can I eat this peanut chocolate?,peanut veg,1.0,0.3333333333333333,1.0,1.0
++ importance,fact,Do I have any food allergies?,peanut,1.0,0.3333333333333333,1.0,1.0
++ importance,fact,What sport do I play?,badminton,1.0,0.3333333333333333,1.0,1.0
++ importance,fact,What do I usually do on Sundays?,badminton,1.0,0.3333333333333333,1.0,1.0
++ importance,fact,What is my favourite film?,movie python,1.0,0.3333333333333333,1.0,1.0
++ importance,fact,Recommend a film like my favourite one,movie,1.0,0.3333333333333333,1.0,1.0
++ importance,fact,Is it okay to order chicken for me?,veg,1.0,0.3333333333333333,1.0,1.0
++ importance,fact,Which instrument am I learning?,guitar,1.0,0.3333333333333333,1.0,1.0
++ importance,fact,Which programming language do I like most?,python study,1.0,0.3333333333333333,1.0,1.0
++ importance,fact,Who is my best friend?,friend sister,1.0,0.3333333333333333,1.0,1.0
++ importance,fact,When is my birthday?,birthday,1.0,0.3333333333333333,1.0,1.0
++ importance,fact,Should you recommend a cappuccino to me?,coffee tea,1.0,0.3333333333333333,1.0,1.0
++ importance,multi,Suggest a drink for me,tea coffee,1.0,0.6666666666666666,1.0,1.0
++ importance,multi,What do I like and dislike drinking?,coffee tea,1.0,0.6666666666666666,1.0,1.0
++ importance,multi,What should I know before ordering food?,,0.0,0.0,0.0,0.0
++ importance,multi,Plan a dinner I can eat safely,,0.0,0.0,0.0,0.0
++ importance,multi,What are my hobbies?,,0.0,0.0,0.0,0.0
++ importance,multi,Who are the people close to me?,friend sister,1.0,0.6666666666666666,1.0,1.0
++ importance,multi,Which exercise do I do?,,0.0,0.0,0.0,0.0
++ importance,multi,What are my academic and career goals?,career study,1.0,0.3333333333333333,0.5,1.0
++ importance,multi,Tell me about my experiences at hackathons,hack_fail hack_win study,1.0,0.6666666666666666,1.0,1.0
++ importance,multi,How have my vivas gone?,viva_good viva_bad,1.0,0.6666666666666666,1.0,1.0
++ importance,multi,What happened on my trips?,trip_good trip_bad,1.0,0.6666666666666666,1.0,1.0
++ importance,multi,What affects me around exam time?,sleep gate study,1.0,0.6666666666666666,1.0,1.0
++ importance,update,When do I go running?,run_new run_old,1.0,0.3333333333333333,1.0,1.0
++ importance,update,What time of day do I jog?,run_new run_old badminton,1.0,0.3333333333333333,1.0,1.0
++ importance,update,Remind me about my running routine,run_new run_old,1.0,0.3333333333333333,1.0,1.0
++ importance,update,Where do I live now?,,0.0,0.0,0.0,0.0
++ importance,update,Which city am I staying in?,city_new city_old,1.0,0.3333333333333333,1.0,1.0
++ importance,update,What kind of place do I live in?,city_old,0.0,0.0,0.0,0.0
++ importance,update,Should I plan my jog before or after college?,,0.0,0.0,0.0,0.0
++ importance,update,What is my current accommodation?,city_new city_old,1.0,0.3333333333333333,1.0,1.0
++ importance,mood,"I feel proud today, remind me of a hackathon",hack_fail hack_win,0.0,0.3333333333333333,1.0,0.5
++ importance,mood,"I feel awful, hackathons never go my way",hack_fail hack_win,1.0,0.3333333333333333,1.0,1.0
++ importance,mood,I'm feeling confident about my viva,viva_good viva_bad,1.0,0.3333333333333333,1.0,1.0
++ importance,mood,I'm so nervous about my viva,viva_good gate sleep,0.0,0.0,0.0,0.25
++ importance,mood,"I'm in a great mood, let's talk about travelling",trip_good,1.0,0.3333333333333333,1.0,1.0
++ importance,mood,Travelling always stresses me out,deadline trip_good,0.0,0.0,0.0,0.0
++ importance,mood,I can't relax tonight,sleep deadline,1.0,0.6666666666666666,1.0,1.0
++ importance,mood,Why was I worried recently?,,0.0,0.0,0.0,0.0
++ mood (full),fact,What should you call me?,,0.0,0.0,0.0,0.0
++ mood (full),fact,What is my name?,name dog,1.0,0.3333333333333333,1.0,1.0
++ mood (full),fact,Which exam am I studying for?,gate study sleep,1.0,0.3333333333333333,1.0,1.0
++ mood (full),fact,Help me plan my exam revision,gate sleep study,1.0,0.3333333333333333,1.0,1.0
++ mood (full),fact,What is my pet called?,dog,1.0,0.3333333333333333,1.0,1.0
++ mood (full),fact,Do I have any animals at home?,dog,1.0,0.3333333333333333,1.0,1.0
++ mood (full),fact,Where does my sister live?,sister city_old,1.0,0.3333333333333333,1.0,1.0
++ mood (full),fact,What is my sister's name?,sister name dog,1.0,0.3333333333333333,1.0,1.0
++ mood (full),fact,What is my college major?,study hack_win,1.0,0.3333333333333333,1.0,1.0
++ mood (full),fact,What am I studying at college?,study career hack_win,1.0,0.3333333333333333,1.0,1.0
++ mood (full),fact,What career do I want?,career study,1.0,0.3333333333333333,1.0,1.0
++ mood (full),fact,What job am I aiming for?,study career,0.0,0.3333333333333333,1.0,0.5
++ mood (full),fact,Can I eat this peanut chocolate?,peanut veg,1.0,0.3333333333333333,1.0,1.0
++ mood (full),fact,Do I have any food allergies?,peanut,1.0,0.3333333333333333,1.0,1.0
++ mood (full),fact,What sport do I play?,badminton,1.0,0.3333333333333333,1.0,1.0
++ mood (full),fact,What do I usually do on Sundays?,badminton,1.0,0.3333333333333333,1.0,1.0
++ mood (full),fact,What is my favourite film?,movie python,1.0,0.3333333333333333,1.0,1.0
++ mood (full),fact,Recommend a film like my favourite one,movie,1.0,0.3333333333333333,1.0,1.0
++ mood (full),fact,Is it okay to order chicken for me?,veg,1.0,0.3333333333333333,1.0,1.0
++ mood (full),fact,Which instrument am I learning?,guitar,1.0,0.3333333333333333,1.0,1.0
++ mood (full),fact,Which programming language do I like most?,python study,1.0,0.3333333333333333,1.0,1.0
++ mood (full),fact,Who is my best friend?,friend sister,1.0,0.3333333333333333,1.0,1.0
++ mood (full),fact,When is my birthday?,birthday,1.0,0.3333333333333333,1.0,1.0
++ mood (full),fact,Should you recommend a cappuccino to me?,coffee tea,1.0,0.3333333333333333,1.0,1.0
++ mood (full),multi,Suggest a drink for me,tea coffee,1.0,0.6666666666666666,1.0,1.0
++ mood (full),multi,What do I like and dislike drinking?,coffee tea,1.0,0.6666666666666666,1.0,1.0
++ mood (full),multi,What should I know before ordering food?,,0.0,0.0,0.0,0.0
++ mood (full),multi,Plan a dinner I can eat safely,,0.0,0.0,0.0,0.0
++ mood (full),multi,What are my hobbies?,,0.0,0.0,0.0,0.0
++ mood (full),multi,Who are the people close to me?,friend sister,1.0,0.6666666666666666,1.0,1.0
++ mood (full),multi,Which exercise do I do?,,0.0,0.0,0.0,0.0
++ mood (full),multi,What are my academic and career goals?,study career,0.0,0.3333333333333333,0.5,0.5
++ mood (full),multi,Tell me about my experiences at hackathons,hack_fail hack_win study,1.0,0.6666666666666666,1.0,1.0
++ mood (full),multi,How have my vivas gone?,viva_good viva_bad,1.0,0.6666666666666666,1.0,1.0
++ mood (full),multi,What happened on my trips?,trip_good trip_bad,1.0,0.6666666666666666,1.0,1.0
++ mood (full),multi,What affects me around exam time?,gate sleep study,1.0,0.6666666666666666,1.0,1.0
++ mood (full),update,When do I go running?,run_new run_old,1.0,0.3333333333333333,1.0,1.0
++ mood (full),update,What time of day do I jog?,run_new run_old badminton,1.0,0.3333333333333333,1.0,1.0
++ mood (full),update,Remind me about my running routine,run_new run_old,1.0,0.3333333333333333,1.0,1.0
++ mood (full),update,Where do I live now?,,0.0,0.0,0.0,0.0
++ mood (full),update,Which city am I staying in?,city_new city_old,1.0,0.3333333333333333,1.0,1.0
++ mood (full),update,What kind of place do I live in?,city_old,0.0,0.0,0.0,0.0
++ mood (full),update,Should I plan my jog before or after college?,,0.0,0.0,0.0,0.0
++ mood (full),update,What is my current accommodation?,city_new city_old,1.0,0.3333333333333333,1.0,1.0
++ mood (full),mood,"I feel proud today, remind me of a hackathon",hack_win hack_fail,1.0,0.3333333333333333,1.0,1.0
++ mood (full),mood,"I feel awful, hackathons never go my way",hack_fail hack_win,1.0,0.3333333333333333,1.0,1.0
++ mood (full),mood,I'm feeling confident about my viva,viva_good viva_bad,1.0,0.3333333333333333,1.0,1.0
++ mood (full),mood,I'm so nervous about my viva,gate sleep viva_bad,0.0,0.3333333333333333,1.0,0.3333333333333333
++ mood (full),mood,"I'm in a great mood, let's talk about travelling",trip_good,1.0,0.3333333333333333,1.0,1.0
++ mood (full),mood,Travelling always stresses me out,deadline trip_good,0.0,0.0,0.0,0.0
++ mood (full),mood,I can't relax tonight,sleep deadline,1.0,0.6666666666666666,1.0,1.0
++ mood (full),mood,Why was I worried recently?,,0.0,0.0,0.0,0.0
+no importance,fact,What should you call me?,,0.0,0.0,0.0,0.0
+no importance,fact,What is my name?,name dog,1.0,0.3333333333333333,1.0,1.0
+no importance,fact,Which exam am I studying for?,gate sleep study,1.0,0.3333333333333333,1.0,1.0
+no importance,fact,Help me plan my exam revision,gate sleep study,1.0,0.3333333333333333,1.0,1.0
+no importance,fact,What is my pet called?,dog,1.0,0.3333333333333333,1.0,1.0
+no importance,fact,Do I have any animals at home?,dog,1.0,0.3333333333333333,1.0,1.0
+no importance,fact,Where does my sister live?,sister city_old,1.0,0.3333333333333333,1.0,1.0
+no importance,fact,What is my sister's name?,sister name dog,1.0,0.3333333333333333,1.0,1.0
+no importance,fact,What is my college major?,study hack_win,1.0,0.3333333333333333,1.0,1.0
+no importance,fact,What am I studying at college?,study career hack_win,1.0,0.3333333333333333,1.0,1.0
+no importance,fact,What career do I want?,career study,1.0,0.3333333333333333,1.0,1.0
+no importance,fact,What job am I aiming for?,study career,0.0,0.3333333333333333,1.0,0.5
+no importance,fact,Can I eat this peanut chocolate?,peanut veg,1.0,0.3333333333333333,1.0,1.0
+no importance,fact,Do I have any food allergies?,peanut,1.0,0.3333333333333333,1.0,1.0
+no importance,fact,What sport do I play?,badminton,1.0,0.3333333333333333,1.0,1.0
+no importance,fact,What do I usually do on Sundays?,badminton,1.0,0.3333333333333333,1.0,1.0
+no importance,fact,What is my favourite film?,movie python,1.0,0.3333333333333333,1.0,1.0
+no importance,fact,Recommend a film like my favourite one,movie,1.0,0.3333333333333333,1.0,1.0
+no importance,fact,Is it okay to order chicken for me?,veg,1.0,0.3333333333333333,1.0,1.0
+no importance,fact,Which instrument am I learning?,guitar,1.0,0.3333333333333333,1.0,1.0
+no importance,fact,Which programming language do I like most?,python study,1.0,0.3333333333333333,1.0,1.0
+no importance,fact,Who is my best friend?,friend sister,1.0,0.3333333333333333,1.0,1.0
+no importance,fact,When is my birthday?,birthday,1.0,0.3333333333333333,1.0,1.0
+no importance,fact,Should you recommend a cappuccino to me?,coffee tea,1.0,0.3333333333333333,1.0,1.0
+no importance,multi,Suggest a drink for me,tea coffee,1.0,0.6666666666666666,1.0,1.0
+no importance,multi,What do I like and dislike drinking?,coffee tea,1.0,0.6666666666666666,1.0,1.0
+no importance,multi,What should I know before ordering food?,,0.0,0.0,0.0,0.0
+no importance,multi,Plan a dinner I can eat safely,,0.0,0.0,0.0,0.0
+no importance,multi,What are my hobbies?,,0.0,0.0,0.0,0.0
+no importance,multi,Who are the people close to me?,sister friend,1.0,0.6666666666666666,1.0,1.0
+no importance,multi,Which exercise do I do?,,0.0,0.0,0.0,0.0
+no importance,multi,What are my academic and career goals?,study career,0.0,0.3333333333333333,0.5,0.5
+no importance,multi,Tell me about my experiences at hackathons,hack_fail hack_win study,1.0,0.6666666666666666,1.0,1.0
+no importance,multi,How have my vivas gone?,viva_good viva_bad,1.0,0.6666666666666666,1.0,1.0
+no importance,multi,What happened on my trips?,trip_good trip_bad,1.0,0.6666666666666666,1.0,1.0
+no importance,multi,What affects me around exam time?,sleep gate study,1.0,0.6666666666666666,1.0,1.0
+no importance,update,When do I go running?,run_new run_old,1.0,0.3333333333333333,1.0,1.0
+no importance,update,What time of day do I jog?,run_new run_old badminton,1.0,0.3333333333333333,1.0,1.0
+no importance,update,Remind me about my running routine,run_new run_old,1.0,0.3333333333333333,1.0,1.0
+no importance,update,Where do I live now?,,0.0,0.0,0.0,0.0
+no importance,update,Which city am I staying in?,city_new city_old,1.0,0.3333333333333333,1.0,1.0
+no importance,update,What kind of place do I live in?,city_old,0.0,0.0,0.0,0.0
+no importance,update,Should I plan my jog before or after college?,,0.0,0.0,0.0,0.0
+no importance,update,What is my current accommodation?,city_new city_old,1.0,0.3333333333333333,1.0,1.0
+no importance,mood,"I feel proud today, remind me of a hackathon",hack_win hack_fail,1.0,0.3333333333333333,1.0,1.0
+no importance,mood,"I feel awful, hackathons never go my way",hack_fail hack_win,1.0,0.3333333333333333,1.0,1.0
+no importance,mood,I'm feeling confident about my viva,viva_good viva_bad,1.0,0.3333333333333333,1.0,1.0
+no importance,mood,I'm so nervous about my viva,viva_bad viva_good sleep,1.0,0.3333333333333333,1.0,1.0
+no importance,mood,"I'm in a great mood, let's talk about travelling",trip_good,1.0,0.3333333333333333,1.0,1.0
+no importance,mood,Travelling always stresses me out,deadline trip_good,0.0,0.0,0.0,0.0
+no importance,mood,I can't relax tonight,deadline sleep,1.0,0.6666666666666666,1.0,1.0
+no importance,mood,Why was I worried recently?,,0.0,0.0,0.0,0.0

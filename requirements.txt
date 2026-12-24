@@ -1,0 +1,8 @@
+gradio>=6,<7
+pymongo>=4.6
+fastembed>=0.7
+vaderSentiment>=3.3.2
+groq>=0.33
+python-dotenv>=1.0
+numpy
+pandas
